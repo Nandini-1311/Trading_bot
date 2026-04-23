@@ -1,0 +1,54 @@
+2026-04-23 15:15:27,847 - INFO - __main__ - Application starts
+2026-04-23 15:15:27,848 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 15:15:27,848 - ERROR - __main__ - Application failed to initialize: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 18, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 25, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
+2026-04-23 15:52:34,422 - INFO - __main__ - CLI invocation received: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-04-23 15:52:34,424 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 15:52:34,424 - ERROR - __main__ - Application failed before order submission: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 68, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 25, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
+2026-04-23 17:10:09,647 - INFO - __main__ - CLI invocation received: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-04-23 17:10:09,648 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 17:10:09,649 - ERROR - __main__ - Application failed before order submission: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 68, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 25, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
+2026-04-23 17:25:49,606 - INFO - __main__ - CLI invocation received: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-04-23 17:25:49,607 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 17:25:49,608 - ERROR - __main__ - Application failed before order submission: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 71, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 27, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
+2026-04-23 17:35:34,819 - INFO - __main__ - CLI invocation received: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-04-23 17:35:34,820 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 17:35:34,820 - ERROR - __main__ - Application failed before order submission: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 71, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 27, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
+2026-04-23 17:36:45,750 - INFO - __main__ - CLI invocation received: symbol=BTCUSDT side=BUY type=MARKET quantity=0.001 price=None
+2026-04-23 17:36:45,751 - ERROR - bot.client - Missing Binance API credentials in environment
+2026-04-23 17:36:45,752 - ERROR - __main__ - Application failed before order submission: Missing API_KEY or API_SECRET in .env file
+Traceback (most recent call last):
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\cli.py", line 71, in main
+    binance_client = BinanceClient()
+  File "C:\Users\Nandani\Desktop\Binance FT\trading_bot\bot\client.py", line 27, in __init__
+    raise ValueError("Missing API_KEY or API_SECRET in .env file")
+ValueError: Missing API_KEY or API_SECRET in .env file
